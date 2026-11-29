@@ -10,7 +10,7 @@ gate before it counts.
 - **Motion mode:** text, icons and charts only; each pair of motion Reels has its own style theme.
 - **Hard mode (healthcare):** blocks diagnoses, cure claims and unsafe advice; requires a WHO/CDC/NHS source; adds
   a "Not medical advice" frame; checks WCAG caption contrast.
-- **Showcase:** `showcase/index.html` (built by `npm run showcase`).
+- **Live showcase:** https://aln-web.github.io/pulse-reels/ (built by `npm run showcase`, deployed by `./deploy-pages.sh`).
 
 ## The live demo
 
@@ -95,6 +95,7 @@ src/cli/                   validate, compliance, new-run, log-step, voices, show
 tests/                     vitest
 runs/<slug>/               one folder per Reel: JSON handoffs, scenes/, composition/, post.txt (media not in git)
 showcase/                  template.html -> index.html + data.json (media copied at build time)
+deploy-pages.sh            publishes showcase/ + videos to GitHub Pages (gh-pages branch)
 EDITS.md                   every manual or after-review fix, logged
 generate.sh, batch.sh      the one-command demo and the batch runner
 ```

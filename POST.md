@@ -27,6 +27,8 @@ word timings, HyperFrames for rendering, 0 ms drift between spoken words and cap
 What surprised us: the AI agent wrote "Three headache red flags" and then listed five. The gate can't catch that
 kind of mistake. A human review step and an edit log (EDITS.md) did. Automation plus review beats either alone.
 
-Built by Team Delta in one week. Repo: https://github.com/ALN-web/pulse-reels
+Built by Team Delta in one week.
+Watch all 10: https://aln-web.github.io/pulse-reels/
+Repo: https://github.com/ALN-web/pulse-reels
 
 #AI #ClaudeCode #HealthTech #ContentAutomation #BuildInPublic

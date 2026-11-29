@@ -81,7 +81,7 @@
   footer { padding-block: 32px 56px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
   @media (max-width: 860px) {
-    header { grid-template-columns: 1fr; padding-block: 36px 24px; }
+    header { grid-template-columns: minmax(0, 1fr); padding-block: 36px 24px; }
     .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .stat:nth-child(4) { border-left: 0; padding-left: 0; }
     .stat:nth-child(n+4) { border-top: 1px solid var(--line); }
